@@ -1,0 +1,11 @@
+torch
+torchvision
+albumentations
+opencv-python
+matplotlib
+numpy
+pillow
+tqdm
+gradio==3.50.0
+scikit-learn
+pandas

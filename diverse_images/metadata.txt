@@ -1,0 +1,248 @@
+DIVERSE TERRAIN IMAGES METADATA
+==================================================
+
+File: sahara_dunes_2.jpg
+Category: Desert
+Terrain: Sand
+Path: diverse_images\sahara_dunes_2.jpg
+------------------------------
+File: rocky_desert_1.jpg
+Category: Desert
+Terrain: Rock
+Path: diverse_images\rocky_desert_1.jpg
+------------------------------
+File: rocky_desert_2.jpg
+Category: Desert
+Terrain: Rock
+Path: diverse_images\rocky_desert_2.jpg
+------------------------------
+File: desert_vegetation_1.jpg
+Category: Desert
+Terrain: Vegetation
+Path: diverse_images\desert_vegetation_1.jpg
+------------------------------
+File: desert_vegetation_2.jpg
+Category: Desert
+Terrain: Vegetation
+Path: diverse_images\desert_vegetation_2.jpg
+------------------------------
+File: desert_oasis_1.jpg
+Category: Desert
+Terrain: Water
+Path: diverse_images\desert_oasis_1.jpg
+------------------------------
+File: desert_oasis_2.jpg
+Category: Desert
+Terrain: Water
+Path: diverse_images\desert_oasis_2.jpg
+------------------------------
+File: salt_desert_1.jpg
+Category: Desert
+Terrain: Ground
+Path: diverse_images\salt_desert_1.jpg
+------------------------------
+File: salt_desert_2.jpg
+Category: Desert
+Terrain: Ground
+Path: diverse_images\salt_desert_2.jpg
+------------------------------
+File: canyon_desert_1.jpg
+Category: Desert
+Terrain: Rock
+Path: diverse_images\canyon_desert_1.jpg
+------------------------------
+File: canyon_desert_2.jpg
+Category: Desert
+Terrain: Rock
+Path: diverse_images\canyon_desert_2.jpg
+------------------------------
+File: desert_mountains_1.jpg
+Category: Desert
+Terrain: Rock
+Path: diverse_images\desert_mountains_1.jpg
+------------------------------
+File: desert_mountains_2.jpg
+Category: Desert
+Terrain: Rock
+Path: diverse_images\desert_mountains_2.jpg
+------------------------------
+File: sand_patterns_1.jpg
+Category: Desert
+Terrain: Sand
+Path: diverse_images\sand_patterns_1.jpg
+------------------------------
+File: aerial_desert_1.jpg
+Category: Aerial
+Terrain: Mixed
+Path: diverse_images\aerial_desert_1.jpg
+------------------------------
+File: aerial_desert_2.jpg
+Category: Aerial
+Terrain: Mixed
+Path: diverse_images\aerial_desert_2.jpg
+------------------------------
+File: aerial_mountain_1.jpg
+Category: Aerial
+Terrain: Rock
+Path: diverse_images\aerial_mountain_1.jpg
+------------------------------
+File: aerial_mountain_2.jpg
+Category: Aerial
+Terrain: Rock
+Path: diverse_images\aerial_mountain_2.jpg
+------------------------------
+File: aerial_coast_1.jpg
+Category: Aerial
+Terrain: Water
+Path: diverse_images\aerial_coast_1.jpg
+------------------------------
+File: aerial_coast_2.jpg
+Category: Aerial
+Terrain: Water
+Path: diverse_images\aerial_coast_2.jpg
+------------------------------
+File: aerial_forest_1.jpg
+Category: Aerial
+Terrain: Vegetation
+Path: diverse_images\aerial_forest_1.jpg
+------------------------------
+File: aerial_forest_2.jpg
+Category: Aerial
+Terrain: Vegetation
+Path: diverse_images\aerial_forest_2.jpg
+------------------------------
+File: aerial_urban_1.jpg
+Category: Aerial
+Terrain: Other
+Path: diverse_images\aerial_urban_1.jpg
+------------------------------
+File: aerial_urban_2.jpg
+Category: Aerial
+Terrain: Other
+Path: diverse_images\aerial_urban_2.jpg
+------------------------------
+File: aerial_river_1.jpg
+Category: Aerial
+Terrain: Water
+Path: diverse_images\aerial_river_1.jpg
+------------------------------
+File: aerial_river_2.jpg
+Category: Aerial
+Terrain: Water
+Path: diverse_images\aerial_river_2.jpg
+------------------------------
+File: aerial_agriculture_1.jpg
+Category: Aerial
+Terrain: Vegetation
+Path: diverse_images\aerial_agriculture_1.jpg
+------------------------------
+File: aerial_agriculture_2.jpg
+Category: Aerial
+Terrain: Vegetation
+Path: diverse_images\aerial_agriculture_2.jpg
+------------------------------
+File: aerial_island_1.jpg
+Category: Aerial
+Terrain: Water
+Path: diverse_images\aerial_island_1.jpg
+------------------------------
+File: mountain_landscape_1.jpg
+Category: Nature
+Terrain: Rock
+Path: diverse_images\mountain_landscape_1.jpg
+------------------------------
+File: mountain_landscape_2.jpg
+Category: Nature
+Terrain: Rock
+Path: diverse_images\mountain_landscape_2.jpg
+------------------------------
+File: forest_landscape_1.jpg
+Category: Nature
+Terrain: Vegetation
+Path: diverse_images\forest_landscape_1.jpg
+------------------------------
+File: forest_landscape_2.jpg
+Category: Nature
+Terrain: Vegetation
+Path: diverse_images\forest_landscape_2.jpg
+------------------------------
+File: lake_landscape_1.jpg
+Category: Nature
+Terrain: Water
+Path: diverse_images\lake_landscape_1.jpg
+------------------------------
+File: lake_landscape_2.jpg
+Category: Nature
+Terrain: Water
+Path: diverse_images\lake_landscape_2.jpg
+------------------------------
+File: coastal_landscape_1.jpg
+Category: Nature
+Terrain: Water
+Path: diverse_images\coastal_landscape_1.jpg
+------------------------------
+File: coastal_landscape_2.jpg
+Category: Nature
+Terrain: Water
+Path: diverse_images\coastal_landscape_2.jpg
+------------------------------
+File: grassland_landscape_1.jpg
+Category: Nature
+Terrain: Vegetation
+Path: diverse_images\grassland_landscape_1.jpg
+------------------------------
+File: grassland_landscape_2.jpg
+Category: Nature
+Terrain: Vegetation
+Path: diverse_images\grassland_landscape_2.jpg
+------------------------------
+File: urban_landscape_1.jpg
+Category: Urban
+Terrain: Other
+Path: diverse_images\urban_landscape_1.jpg
+------------------------------
+File: urban_landscape_2.jpg
+Category: Urban
+Terrain: Other
+Path: diverse_images\urban_landscape_2.jpg
+------------------------------
+File: industrial_area_1.jpg
+Category: Urban
+Terrain: Other
+Path: diverse_images\industrial_area_1.jpg
+------------------------------
+File: industrial_area_2.jpg
+Category: Urban
+Terrain: Other
+Path: diverse_images\industrial_area_2.jpg
+------------------------------
+File: road_infrastructure_1.jpg
+Category: Urban
+Terrain: Other
+Path: diverse_images\road_infrastructure_1.jpg
+------------------------------
+File: volcanic_terrain_1.jpg
+Category: Special
+Terrain: Rock
+Path: diverse_images\volcanic_terrain_1.jpg
+------------------------------
+File: volcanic_terrain_2.jpg
+Category: Special
+Terrain: Rock
+Path: diverse_images\volcanic_terrain_2.jpg
+------------------------------
+File: glacier_terrain_1.jpg
+Category: Special
+Terrain: Other
+Path: diverse_images\glacier_terrain_1.jpg
+------------------------------
+File: wetland_terrain_1.jpg
+Category: Special
+Terrain: Water
+Path: diverse_images\wetland_terrain_1.jpg
+------------------------------
+File: wetland_terrain_2.jpg
+Category: Special
+Terrain: Water
+Path: diverse_images\wetland_terrain_2.jpg
+------------------------------
